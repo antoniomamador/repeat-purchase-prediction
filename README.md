@@ -2,7 +2,7 @@
 
 Machine Learning 2026/2027, Group 36
 
-**Authors:** _add names_
+**Authors:** António Amador, Tiago Sequeira, Miguel Cunha
 
 ## The problem
 
